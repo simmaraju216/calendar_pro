@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calendar-container">
+    <!-- Month Header with Navigation -->
+    <div class="month-header">
+      <button id="prev-month" class="nav-btn">&#8249;</button>
+      <p class="month-name" id="month-name">June</p>
+      <button id="next-month" class="nav-btn">&#8250;</button>
+    </div>
+
+    <!-- Today Info -->
+    <p class="day-name" id="day-name">Tuesday</p>
+    <p class="day-number" id="day-number">10</p>
+    <p class="year" id="year">2025</p> 
+
+    <!-- Mini calendar grid -->
+    <div class="calendar-grid" id="calendar-grid">
+      <!-- Days will be generated dynamically by JS -->
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

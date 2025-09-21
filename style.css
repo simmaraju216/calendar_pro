@@ -1,0 +1,112 @@
+/* Body and font */
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg,#f841f5, #1792ea, #15dd9e, #f841f5);
+}
+
+/* Calendar card container with gradient */
+.calendar-container {
+    background: linear-gradient(145deg, #ffffff, #ffe6f0);
+    width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.calendar-container:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    background: linear-gradient(145deg, #f7ffe6, #ffd1e0);
+}
+
+/* Month header with gradient */
+.month-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #ff6a00, #ffb347);
+    padding: 12px 20px;
+}
+
+.month-name {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.nav-btn {
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    transition: background 0.3s;
+}
+
+.nav-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* Today info */
+.day-name {
+    font-size: 18px;
+    color: #666;
+    margin: 10px 0 0 0;
+}
+
+.day-number {
+    font-size: 80px;
+    font-weight: bold;
+    color: #333;
+    margin: 5px 0;
+}
+
+.year {
+    font-size: 18px;
+    color: #999;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+/* Calendar grid */
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    padding: 10px 15px 20px 15px;
+    gap: 5px;
+}
+
+/* Day cells */
+.calendar-grid div {
+    height: 36px;
+    line-height: 36px;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Day cells hover effect with gradient */
+.calendar-grid div:hover {
+    background: linear-gradient(135deg, #ff9a9e, #ff6a88);
+    color: white;
+}
+
+/* Highlight today */
+.today {
+    background: linear-gradient(135deg, #ff512f, #ff6a00);
+    color: white;
+    font-weight: bold;
+}
